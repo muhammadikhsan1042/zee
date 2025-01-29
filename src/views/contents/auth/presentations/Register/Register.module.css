@@ -1,0 +1,16 @@
+.zee-auth-register-page__introduce > h1 {
+  @apply text-3xl font-extrabold;
+}
+
+.zee-auth-register-page__introduce > span {
+  @apply text-gray-400 text-justify font-semibold;
+}
+
+.zee-auth-register-page__button-back,
+.zee-auth-register-page__button-register {
+  @apply w-full;
+}
+
+.zee-auth-register-page__button-back {
+  @apply -mt-5;
+}

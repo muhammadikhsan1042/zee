@@ -1,0 +1,3 @@
+.zee-containers-data-grid-local-component {
+  @apply row-start-1 row-end-2 flex gap-3 flex-col;
+}

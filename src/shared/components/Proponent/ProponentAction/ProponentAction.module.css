@@ -1,0 +1,3 @@
+.zee-proponent-action-local-component {
+  @apply flex flex-col gap-2 min-h-fit h-fit flex-shrink-0 px-4;
+}

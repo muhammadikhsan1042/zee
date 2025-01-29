@@ -1,0 +1,7 @@
+.zee-auth-content-right-layout__left-section {
+  @apply w-1/2 h-full bg-[#bcefff] sticky left-0 top-0;
+}
+
+.zee-auth-content-right-layout__left-section--images {
+  @apply w-full h-full bg-contain bg-no-repeat bg-center;
+}

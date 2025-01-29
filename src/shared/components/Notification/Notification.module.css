@@ -1,0 +1,7 @@
+.zee-notification-local-component {
+    @apply transition-all duration-300 z-20 fixed right-6 h-0 w-0 bottom-4 overflow-hidden;
+}
+
+.zee-notification-local-component--show {
+    @apply w-[420px] h-14;
+}

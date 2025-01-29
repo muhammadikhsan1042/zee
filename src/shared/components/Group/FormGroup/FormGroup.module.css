@@ -1,0 +1,23 @@
+.zee-form-group-component {
+  @apply flex gap-8 border-t border-b border-basic-black py-3 px-4;
+}
+
+.zee-form-group-component__text {
+  @apply bg-basic-white w-64 py-5 flex-shrink-0 text-sm;
+}
+
+.zee-form-group-component__title {
+  @apply uppercase font-bold;
+}
+
+.zee-form-group-component__hint {
+  @apply text-justify mt-3;
+}
+
+.zee-form-group-component__section {
+  @apply relative w-full;
+}
+
+.zee-form-group-component__form {
+  @apply flex flex-col gap-2;
+}

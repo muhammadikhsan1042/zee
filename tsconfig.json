@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "baseUrl": "./src",
+    "module": "CommonJS",
+    "moduleResolution": "node",
+    "preserveConstEnums": true,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "allowSyntheticDefaultImports": true,
+    "jsx": "react-jsx",
+    "strict": true,
+    "outDir": "./dist/types",
+    "strictFunctionTypes": true,
+    "skipLibCheck": false,
+    "paths": {
+      "@config/*" : ["config/*"],
+      "@shared/*" : ["shared/*"],
+    }
+  },
+  "exclude": ["node_modules"],
+  "include": ["src"],
+}

@@ -1,0 +1,3 @@
+.zee-auth-content-left-layout {
+  @apply flex h-full border border-gray-200 overflow-auto;
+}

@@ -1,0 +1,7 @@
+.zee-proponent-container-local-component{
+    @apply h-full flex flex-col gap-2;
+}
+
+.zee-proponent-container-local-component__content {
+    @apply flex-grow overflow-hidden hover:overflow-auto px-4;
+}

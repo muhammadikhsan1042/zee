@@ -1,0 +1,3 @@
+.zee-container-form-local-compoenent {
+  @apply flex justify-center row-start-1 row-end-3 h-fit;
+}

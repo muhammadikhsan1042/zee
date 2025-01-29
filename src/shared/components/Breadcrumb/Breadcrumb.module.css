@@ -1,0 +1,15 @@
+.zee-breadcrumb-local-component {
+  @apply w-full h-full flex flex-col justify-center;
+}
+
+.zee-breadcrumb-local-component__title {
+  @apply text-2xl font-bold font-grenze;
+}
+
+.zee-breadcrumb-local-component__crumbs {
+  @apply flex gap-1 items-center;
+}
+
+.zee-breadcrumb-local-component__crumb-item {
+  @apply font-grenze text-gray-400 last:text-basic-black;
+}

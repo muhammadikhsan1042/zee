@@ -1,0 +1,41 @@
+.zee-auth-login-page__button-register,
+.zee-auth-login-page__button-login {
+  @apply w-full;
+}
+
+.zee-auth-login-page__button-register {
+  @apply -mt-5;
+}
+
+.zee-auth-login-page__introduce {
+  @apply mb-5;
+}
+
+.zee-auth-login-page__introduce > h1 {
+  @apply text-3xl font-extrabold;
+}
+
+.zee-auth-login-page__introduce > span {
+  @apply text-gray-400 text-justify font-semibold;
+}
+
+.zee-auth-login-page__optional {
+  @apply flex justify-end text-sm text-gray-400 font-normal hover:text-gray-500;
+}
+
+.zee-auth-login-page__remember-me-checkbox {
+  @apply flex items-center;
+}
+
+.zee-auth-login-page__remember-me {
+  @apply w-fit;
+}
+
+.zee-auth-login-page__forgot-password,
+.zee-auth-login-page__remember-me {
+  @apply flex gap-2 items-center cursor-pointer;
+}
+
+.zee-auth-login-page__forgot-password {
+  @apply justify-end;
+}

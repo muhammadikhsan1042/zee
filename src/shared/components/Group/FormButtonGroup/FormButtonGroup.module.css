@@ -1,0 +1,7 @@
+.zee-form-button-group {
+  @apply flex justify-end gap-3 sticky bottom-0 -mb-4 w-full bg-basic-white p-4 right-0 z-10;
+}
+
+.zee-form-button-group button {
+  @apply w-32;
+}

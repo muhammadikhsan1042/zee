@@ -1,0 +1,7 @@
+.zee-auth-content-right-layout__right-section {
+  @apply w-1/2 py-7 min-h-full h-fit bg-basic-white flex items-center justify-center;
+}
+
+.zee-auth-content-right-layout__right-section__wrap-side {
+  @apply flex flex-col gap-8 w-2/3;
+}

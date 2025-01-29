@@ -1,0 +1,30 @@
+.zee-dashboard-layout{
+  @apply grid w-full h-screen overflow-auto;
+  grid-template-columns: 98px 360px calc(100% - 458px);
+  grid-template-rows: 98px calc(100% - 98px) max-content;
+}
+
+.zee-dashboard-layout__header {
+  @apply sticky top-0 left-[458px] z-10 border-b-[12px] border-gray-50
+    col-start-3 col-end-4 row-start-1 row-end-2 flex items-center bg-basic-white;
+}
+
+.zee-dashboard-layout__breadcrumb {
+  @apply sticky top-0 left-[98px] bg-blue-50
+    col-start-2 col-end-3 row-start-1 row-end-2 px-4;
+}
+
+.zee-dashboard-layout__sidebar {
+  @apply sticky left-0 top-0 border-r-2 border-gray-50 bg-basic-white
+    col-start-1 col-end-2 row-start-1 row-end-3 z-10;
+}
+
+.zee-dashboard-layout__proponent {
+  @apply sticky top-[98px] left-[98px] bg-blue-50
+    col-start-2 col-end-3 row-start-2 row-end-3 py-4;
+}
+
+.zee-dashboard-layout__main {
+  @apply col-start-3 col-end-4 row-start-2 row-end-4 border-b-[12px]
+    border-gray-50 bg-basic-white p-7;
+}

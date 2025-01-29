@@ -1,0 +1,38 @@
+.zee-sidebar-other {
+  @apply grid h-full w-full;
+  grid-template-columns: 1fr;
+  grid-template-rows: 86px auto 56px;
+}
+
+.zee-sidebar-other__brand {
+  @apply col-span-1 row-start-1 row-end-2 justify-self-center self-center;
+}
+
+.zee-sidebar-other__menu {
+  @apply flex flex-col justify-center col-span-1 row-start-2 row-end-3 content-center;
+}
+
+.zee-sidebar-other__logout {
+  @apply col-span-1 row-start-3 row-end-4 relative cursor-pointer;
+}
+
+.zee-sidebar-other__logout-icon {
+  @apply w-full h-full flex justify-center items-center;
+}
+
+.zee-sidebar-other__logout:hover > .zee-sidebar-other__logout-icon {
+  @apply bg-blue-50;
+}
+
+.zee-sidebar-other__logout-label {
+  @apply absolute w-0 px-0 overflow-hidden transition-all duration-200
+    left-[86px] min-h-full bg-basic-white top-0 flex flex-col items-start justify-center;
+}
+
+.zee-sidebar-other__logout:hover > .zee-sidebar-other__logout-label {
+  @apply w-56 overflow-visible;
+}
+
+.zee-sidebar-other__logout:hover>.zee-sidebar-other__logout-label {
+  @apply px-4;
+}
