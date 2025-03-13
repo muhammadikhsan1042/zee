@@ -6,7 +6,7 @@ import { t, resolvePathRoute } from "@shared/utilities";
 import { ROUTES } from "@shared/static/abstracts";
 import { BreadcrumbComponent } from "./Breadcrumb.type";
 
-import styles from "./Breadcrumb.module.css";
+import * as styles from "./Breadcrumb.module.css";
 
 const Breadcrumb: BreadcrumbComponent = memo(
   ({
@@ -39,7 +39,7 @@ const Breadcrumb: BreadcrumbComponent = memo(
                   <Fragment key={`${id}`}>
                     {
                       i >= 1 && (
-                        <span className={styles["zee-breadcrumb-local-component__crumb-separator"]}>
+                        <span>
                           /
                         </span>
                       )

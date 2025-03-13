@@ -7,7 +7,7 @@ import {
   useQuery,
 } from "@pensiel/supports/v1";
 import { ChangeEvent, memo } from "react";
-import styles from "./Search.module.css";
+import * as styles from "./Search.module.css";
 import { SearchComponent } from "./Search.type";
 
 const Search : SearchComponent = memo(

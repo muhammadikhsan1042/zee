@@ -26,5 +26,5 @@
 
 .zee-dashboard-layout__main {
   @apply col-start-3 col-end-4 row-start-2 row-end-4 border-b-[12px]
-    border-gray-50 bg-basic-white p-7;
+    border-gray-50 bg-basic-white py-7;
 }

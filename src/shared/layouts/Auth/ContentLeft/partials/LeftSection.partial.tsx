@@ -1,5 +1,5 @@
 import { FunctionComponent, PropsWithChildren, memo } from "react";
-import styles from "./LeftSection.module.css";
+import * as styles from "./LeftSection.module.css";
 
 const LeftSection: FunctionComponent<PropsWithChildren> = memo(
   ({ children }) => (

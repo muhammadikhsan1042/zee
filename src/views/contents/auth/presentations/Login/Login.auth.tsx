@@ -8,7 +8,7 @@ import {
 } from "@pensiel/supports/v1";
 import { t, resolvePathRoute } from "@shared/utilities";
 import { Link } from "react-router-dom";
-import styles from "./Login.module.css";
+import * as styles from "./Login.module.css";
 import { useLoginUtility } from "./utilities";
 
 const LoginAuth : FunctionComponent = memo(
@@ -29,7 +29,7 @@ const LoginAuth : FunctionComponent = memo(
     }, [isSecret]);
 
     return (
-      <AuthContentRightLayout className={styles["zee-auth-login-page"]}>
+      <AuthContentRightLayout>
         <div className={styles["zee-auth-login-page__introduce"]}>
           <h1>{t("AUTH.LOGIN.TITLE")}</h1>
           <span>{t("AUTH.LOGIN.INTRODUCE")}</span>

@@ -1,5 +1,5 @@
 import { FunctionComponent, PropsWithChildren } from "react";
-import styles from "./FormButtonGroup.module.css";
+import * as styles from "./FormButtonGroup.module.css";
 
 const FormButtonGroup : FunctionComponent<PropsWithChildren> = ({
   children,

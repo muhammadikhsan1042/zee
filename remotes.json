@@ -1,3 +1,4 @@
 {
-    "@pensiel/supports": "zeerdas_support@http://localhost:9001/remoteModule.js"
+    "@pensiel/supports": "pensiel_support@http://localhost:9001/remoteModule.js",
+    "@pensiel/template": "pensiel_template@http://localhost:9002/remoteModule.js"
 }

@@ -12,7 +12,7 @@ import {
 import { t, resolvePathRoute } from "@shared/utilities";
 import { Link } from "react-router-dom";
 import { useRegisterPage } from "./utilities";
-import styles from "./Register.module.css";
+import * as styles from "./Register.module.css";
 
 const RegisterAuth : FunctionComponent = memo(
   () => {
@@ -37,7 +37,7 @@ const RegisterAuth : FunctionComponent = memo(
     }, [isSecret]);
 
     return (
-      <AuthContentLeftLayout className={styles["zee-auth-register-page"]}>
+      <AuthContentLeftLayout>
         <div className={styles["zee-auth-register-page__introduce"]}>
           <h1>{t("AUTH.REGISTER.TITLE")}</h1>
           <span>{t("AUTH.REGISTER.INTRODUCE")}</span>

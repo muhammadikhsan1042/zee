@@ -15,6 +15,17 @@ export const SIDEBARMENU : MenuItemProps[] = [
     ],
   },
   {
+    id: "editor",
+    icon: "editor",
+    path: ROUTES.EDITOR.INDEX,
+    item: [
+      {
+        index: true,
+        label: t("SIDEBAR.EDITOR"),
+      },
+    ],
+  },
+  {
     id: "analytics",
     icon: "analytic",
     path: ROUTES.ANALYTICS.INDEX,

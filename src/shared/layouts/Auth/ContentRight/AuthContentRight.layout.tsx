@@ -1,6 +1,6 @@
 import { memo } from "react";
 import classNames from "classnames";
-import styles from "./AuthContentRight.module.css";
+import * as styles from "./AuthContentRight.module.css";
 import { LeftSection, RightSection } from "./partials";
 import { AuthContentRightLayoutComponent } from "./AuthContentRight.type";
 

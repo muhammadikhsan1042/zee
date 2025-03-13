@@ -15,6 +15,7 @@ import { useSelector } from "react-redux";
 import { sessionSelector } from "@shared/redux/System/System.selector";
 import { AppearanceRoutes } from "./contents/appearance";
 import { AuthRoutes } from "./contents/auth";
+import { EditorRoutes } from "./contents/editor";
 
 const LoginNavigate: FunctionComponent = () => {
   const { href } = window.location;
@@ -63,6 +64,11 @@ const AccessRoute: CustomRouteObject[] = [
         path: ROUTES.APPEARANCE.INDEX,
         Component: Outlet,
         children: AppearanceRoutes,
+      },
+      {
+        path: ROUTES.EDITOR.INDEX,
+        Component: Outlet,
+        children: EditorRoutes,
       },
       {
         path: ROUTES.OTHER,
@@ -122,8 +128,9 @@ const routes = (isLogin: boolean) : RouteObject[] => {
 };
 
 const MainRoutes: FunctionComponent = memo(() => {
+  // eslint-disable-next-line no-unused-vars
   const session = useSelector(sessionSelector);
-  const router = createBrowserRouter(routes(session.access));
+  const router = createBrowserRouter(routes(true));
 
   return <RouterProvider key={String.key()} router={router} />;
 });

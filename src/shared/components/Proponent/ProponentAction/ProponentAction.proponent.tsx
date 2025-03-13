@@ -1,6 +1,6 @@
 import { Button } from "@pensiel/supports/v1";
 import { memo } from "react";
-import styles from "./ProponentAction.module.css";
+import * as styles from "./ProponentAction.module.css";
 import { ProponentActionComponent } from "./ProponentAction.type";
 
 const ProponentAction: ProponentActionComponent = memo(

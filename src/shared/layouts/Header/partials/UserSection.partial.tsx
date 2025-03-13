@@ -8,7 +8,7 @@ import { useSelector } from "react-redux";
 import { sessionUserSelector } from "@shared/redux/System/System.selector";
 import classNames from "classnames";
 import DropdownMenuPartial from "./DropdownMenu.partial";
-import styles from "./UserSection.module.css";
+import * as styles from "./UserSection.module.css";
 
 const UserSectionPartial : FunctionComponent = memo(
   () => {

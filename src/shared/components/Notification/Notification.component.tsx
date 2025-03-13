@@ -6,7 +6,7 @@ import {
   memo,
 } from "react";
 
-import styles from "./Notification.module.css";
+import * as styles from "./Notification.module.css";
 import { useNotification } from "./Notification.utility";
 
 const Notification: FunctionComponent<PropsWithChildren> = memo(

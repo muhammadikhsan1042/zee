@@ -3,7 +3,7 @@ import { memo } from "react";
 import { NavLink } from "react-router-dom";
 import { Icon } from "@pensiel/supports/v1";
 import { resolvePathRoute } from "@shared/utilities";
-import styles from "./MenuItem.module.css";
+import * as styles from "./MenuItem.module.css";
 import { MenuItemComponent } from "./MenuItem.type";
 
 const MenuItemPartial: MenuItemComponent = memo(

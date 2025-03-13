@@ -6,7 +6,7 @@ import { MainRoutes } from "views";
 import ReduxProvider from "@shared/redux/Provider.redux";
 import ContextProvider from "@shared/contexts";
 import { enableMapSet } from "immer";
-import styles from "./Bootstrap.module.css";
+import * as styles from "./Bootstrap.module.css";
 
 const providers = [
   Suspense,

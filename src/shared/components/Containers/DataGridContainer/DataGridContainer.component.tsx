@@ -1,5 +1,5 @@
 import { memo } from "react";
-import styles from "./DataGridContainer.module.css";
+import * as styles from "./DataGridContainer.module.css";
 import { ContainerDataGridComponent } from "./DataGridContainer.type";
 
 const ContainerDataGrid: ContainerDataGridComponent = memo(

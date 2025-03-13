@@ -1,7 +1,7 @@
 import { Icon } from "@pensiel/supports/v1";
 import { memo } from "react";
 import { Link } from "react-router-dom";
-import styles from "./DropdownMenu.module.css";
+import * as styles from "./DropdownMenu.module.css";
 import { DropdownMenuComponent } from "./DropdownMenu.type";
 
 const DropdownMenuPartial: DropdownMenuComponent = memo(

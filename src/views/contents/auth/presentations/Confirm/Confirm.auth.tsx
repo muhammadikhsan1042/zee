@@ -3,7 +3,7 @@ import { AuthContentLeftLayout } from "@shared/layouts/Auth";
 import { Navigate, useLocation } from "react-router-dom";
 import { resolvePathRoute, t } from "@shared/utilities";
 import { ROUTES } from "@shared/static/abstracts";
-import styles from "./Confirm.module.css";
+import * as styles from "./Confirm.module.css";
 
 const ConfirmAuth : FunctionComponent = memo(
   () => {

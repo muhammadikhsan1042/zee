@@ -1,6 +1,6 @@
 import { Portal } from "@pensiel/supports/v1";
 import { memo } from "react";
-import styles from "./ProponentContainer.module.css";
+import * as styles from "./ProponentContainer.module.css";
 import { ProponentContainerComponent } from "./ProponentContainer.type";
 
 const ProponentContainer: ProponentContainerComponent = memo(

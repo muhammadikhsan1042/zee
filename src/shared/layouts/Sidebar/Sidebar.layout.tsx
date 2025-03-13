@@ -6,7 +6,7 @@ import { Link } from "react-router-dom";
 import { clickElement, Icon } from "@pensiel/supports/v1";
 import { useLogoutUtility } from "@shared/hooks";
 import { MenuItemPartial } from "./partials";
-import styles from "./Sidebar.module.css";
+import * as styles from "./Sidebar.module.css";
 
 const SidebarLayout : FunctionComponent = memo(
   () => {

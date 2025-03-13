@@ -1,7 +1,7 @@
 import { memo } from "react";
 import { ContainerFormComponent } from "./FormContainer.type";
 
-import styles from "./FormContainer.module.css";
+import * as styles from "./FormContainer.module.css";
 
 const ContainerForm: ContainerFormComponent = memo(
   ({ children, proponent }) => (

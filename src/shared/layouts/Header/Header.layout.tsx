@@ -1,5 +1,5 @@
 import { FunctionComponent, memo } from "react";
-import styles from "./Header.module.css";
+import * as styles from "./Header.module.css";
 import { UserSectionPartial } from "./partials";
 
 const HeaderLayout : FunctionComponent = memo(

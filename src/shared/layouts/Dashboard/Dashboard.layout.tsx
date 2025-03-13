@@ -2,7 +2,7 @@ import { FunctionComponent, memo } from "react";
 import { Outlet } from "react-router-dom";
 import { HeaderLayout } from "../Header";
 import { SidebarLayout } from "../Sidebar";
-import styles from "./Dashboard.module.css";
+import * as styles from "./Dashboard.module.css";
 
 const DashboardLayout : FunctionComponent = memo(
   () => (

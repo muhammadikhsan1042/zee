@@ -37,7 +37,7 @@ exports.default = (env, argv) => {
       splitChunks: {
         chunks: "all",
         usedExports: false,
-      }
+      },
     },
     resolve: {
       extensions: [".js", ".json", ".wasm", ".ts", ".tsx", ".jsx"],
@@ -53,31 +53,36 @@ exports.default = (env, argv) => {
       ],
     },
     module: {
-      rules: [{
-        test: /\.?(js|jsx|ts|tsx)$/,
-        exclude: /node_modules/,
-        use: ["babel-loader"],
-      },
-      {
-        test: /\.css$/i,
-        use: [
-          "style-loader",
-          {
-            loader: "css-loader",
-            options: {
-              url: true,
-              import: true,
-              importLoaders: 1,
-              modules: {
-                localIdentName: !production
-                  ? "[local]"
-                  : "[sha256:hash:base64:32]",
+      rules: [
+        {
+          test: /\.?(js|jsx|ts|tsx)$/,
+          exclude: /node_modules/,
+          use: ["babel-loader"],
+        },
+        {
+          test: /\.css$/i,
+          use: [
+            "style-loader",
+            {
+              loader: "css-loader",
+              options: {
+                url: true,
+                import: true,
+                importLoaders: 1,
+                modules: {
+                  localIdentName: !production
+                    ? "[local]"
+                    : "[sha256:hash:base64:32]",
+                },
               },
             },
-          },
-          "postcss-loader",
-        ],
-      },
+            "postcss-loader",
+          ],
+        },
+        {
+          test: /\.svg$/,
+          use: ["file-loader"],
+        },
       ],
     },
     plugins: [
@@ -88,10 +93,9 @@ exports.default = (env, argv) => {
       new HtmlWebpackPlugin({
         template: path.join(__dirname, "public", "index.html"),
         publicPath: "/",
-        minify: true,
         favicon: path.join(__dirname, "public", "assets", "images", "favicon.ico"),
-        chunks: 'all',
-        minify: 'auto',
+        chunks: "all",
+        minify: "auto",
       }),
       new CopyPlugin({
         patterns: [{
@@ -114,7 +118,7 @@ exports.default = (env, argv) => {
         },
       }),
       new SourceMapDevToolPlugin({
-        filename: '[file].map[query]'
+        filename: "[file].map[query]",
       }),
     ],
     devServer: {

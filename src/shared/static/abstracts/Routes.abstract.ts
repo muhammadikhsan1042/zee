@@ -12,6 +12,10 @@ export abstract class ROUTES {
     VERIFY: "verify/:{0}",
   };
 
+  static readonly EDITOR = {
+    INDEX: "editor",
+  };
+
   static readonly ANALYTICS = {
     INDEX: "analytics",
   };

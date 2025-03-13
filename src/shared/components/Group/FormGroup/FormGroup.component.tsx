@@ -1,5 +1,5 @@
 import { memo } from "react";
-import styles from "./FormGroup.module.css";
+import * as styles from "./FormGroup.module.css";
 import { FormGroupComponent } from "./FormGroup.type";
 
 const FormGroup : FormGroupComponent = memo(

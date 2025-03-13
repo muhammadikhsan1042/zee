@@ -4,7 +4,7 @@ import { ERRORMESSAGE, ROUTES } from "@shared/static/abstracts";
 import { Form, REGEX, Button } from "@pensiel/supports/v1";
 import { Link } from "react-router-dom";
 import { t, resolvePathRoute } from "@shared/utilities";
-import styles from "./ForgotPassword.module.css";
+import * as styles from "./ForgotPassword.module.css";
 import { useForgotPasswordUtility } from "./utilities/ForgotPassword.utility";
 
 const ForgotPasswordAuth : FunctionComponent = memo(
@@ -12,7 +12,7 @@ const ForgotPasswordAuth : FunctionComponent = memo(
     const { handleSubmit } = useForgotPasswordUtility();
 
     return (
-      <AuthContentLeftLayout className={styles["zee-auth-forgot-password-page"]}>
+      <AuthContentLeftLayout>
         <div className={styles["zee-auth-forgot-password-page__introduce"]}>
           <h1>{t("AUTH.FORGOTPASSWORD.TITLE")}</h1>
           <span>{t("AUTH.FORGOTPASSWORD.INTRODUCE")}</span>
