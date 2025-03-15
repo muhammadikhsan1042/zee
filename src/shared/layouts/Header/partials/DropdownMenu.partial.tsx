@@ -11,10 +11,10 @@ const DropdownMenuPartial: DropdownMenuComponent = memo(
     <Link
       id={id}
       to={url}
-      className={styles["zee-header-other__user-section__drowpdown-item"]}
+      className={styles["zee-header-layout__user-section__drowpdown-item"]}
     >
       <span>
-        <Icon id={`zee-header-other__user-section-${id}-icon`} name={icon} size={24} />
+        <Icon id={`zee-header-layout__user-section-${id}-icon`} name={icon} size={24} />
       </span>
       <span> {label} </span>
     </Link>

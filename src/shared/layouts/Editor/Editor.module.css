@@ -1,0 +1,7 @@
+.zee-editor-layout {
+    @apply h-full w-full flex gap-2;
+}
+
+.zee-editor-layout__action-area {
+    @apply flex flex-1 justify-center;
+}

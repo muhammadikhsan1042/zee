@@ -44,13 +44,16 @@ export const systemReducer = createReducer<SystemStore>(initialState, (builder) 
     })
     .addCase(currentUserAction.pending, (state) => {
       state.pipeline.global.push(currentUserAction.name);
+      return state;
     })
     .addCase(currentUserAction.fulfilled, (state, { payload }) => {
       state.pipeline.global = state.pipeline.global.delete(currentUserAction.name);
       state.session.user = payload.data;
+      return state;
     })
     .addCase(currentUserAction.rejected, (state) => {
       state.pipeline.global = state.pipeline.global.delete(currentUserAction.name);
+      return state;
     })
     .addCase(resetSystemStateAction, () => systemReducer.getInitialState());
 });

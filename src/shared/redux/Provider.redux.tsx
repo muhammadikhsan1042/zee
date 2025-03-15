@@ -3,11 +3,13 @@ import { FunctionComponent, memo, PropsWithChildren } from "react";
 import { Provider } from "react-redux";
 import reactotron from "@config/Reactotron.config";
 import { systemReducer } from "./System/System.reducer";
+import { contentReducer } from "./Content/Content.reducer";
 
 export const store = configureStore({
   devTools: process.env.APPLICATION_MODE === "DEBUG",
   reducer: {
     system: systemReducer,
+    content: contentReducer,
   },
   enhancers: (getDefaultEnhancers) => {
     const enhancers = getDefaultEnhancers();

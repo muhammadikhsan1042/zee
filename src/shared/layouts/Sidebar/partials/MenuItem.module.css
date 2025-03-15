@@ -1,28 +1,28 @@
-.zee-sidebar-other__menu-item {
+.zee-sidebar-layout__menu-item {
   @apply relative cursor-pointer w-full min-h-[56px];
 }
 
-.zee-sidebar-other__menu-item-icon {
+.zee-sidebar-layout__menu-item-icon {
   @apply flex w-full h-full justify-center items-center;
 }
 
-.zee-sidebar-other__menu-item-label__sub-item {
+.zee-sidebar-layout__menu-item-label__sub-item {
   @apply h-[56px] w-full flex items-center transition-all duration-300 hover:bg-blue-10;
 }
 
-.zee-sidebar-other__menu-item-icon--active,
-.zee-sidebar-other__menu-item:hover>.zee-sidebar-other__menu-item-icon {
+.zee-sidebar-layout__menu-item-icon--active,
+.zee-sidebar-layout__menu-item:hover>.zee-sidebar-layout__menu-item-icon {
   @apply bg-blue-50;
 }
 
-.zee-sidebar-other__menu-item-label {
+.zee-sidebar-layout__menu-item-label {
   @apply absolute w-0 px-0 overflow-hidden transition-all duration-200 left-[98px] min-h-full bg-basic-white top-0 flex flex-col items-start justify-center;
 }
 
-.zee-sidebar-other__menu-item:hover>.zee-sidebar-other__menu-item-label {
+.zee-sidebar-layout__menu-item:hover>.zee-sidebar-layout__menu-item-label {
   @apply w-56 overflow-visible;
 }
 
-.zee-sidebar-other__menu-item:hover .zee-sidebar-other__menu-item-label__sub-item{
+.zee-sidebar-layout__menu-item:hover .zee-sidebar-layout__menu-item-label__sub-item{
   @apply px-4;
 }

@@ -29,25 +29,25 @@ const UserSectionPartial : FunctionComponent = memo(
     const ref = useOutsideAction<HTMLDivElement>(handleOutside);
 
     return (
-      <div ref={ref} className={styles["zee-header-other__user-section"]}>
+      <div ref={ref} className={styles["zee-header-layout__user-section"]}>
         <div
-          className={styles["zee-header-other__user-section__user"]}
+          className={styles["zee-header-layout__user-section__user"]}
           {...clickElement(handleClick)}
         >
-          <div className={styles["zee-header-other__user-section__user-identity"]}>
-            <span className={styles["zee-header-other__user-section__label"]}>
+          <div className={styles["zee-header-layout__user-section__user-identity"]}>
+            <span className={styles["zee-header-layout__user-section__label"]}>
               { t("HEADER.USER") }
             </span>
-            <span className={styles["zee-header-other__user-section__user-name"]}>{displayName}</span>
+            <span className={styles["zee-header-layout__user-section__user-name"]}>{displayName}</span>
           </div>
-          <div className={styles["zee-header-other__user-section__arrow-dropdown"]}>
+          <div className={styles["zee-header-layout__user-section__arrow-dropdown"]}>
             <Icon id="zee-user-section__header__icon-arrow" name="arrow" size={24} rotate={show ? 180 : 0} />
           </div>
         </div>
         <div
           className={classNames(
-            styles["zee-header-other__user-section__drowpdown-menu"],
-            { [styles["zee-header-other__user-section__drowpdown-menu--show"]]: show },
+            styles["zee-header-layout__user-section__drowpdown-menu"],
+            { [styles["zee-header-layout__user-section__drowpdown-menu--show"]]: show },
           )}
           {...clickElement(handleClick)}
           tabIndex={-1}

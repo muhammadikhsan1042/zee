@@ -1,12 +1,12 @@
-.zee-header-other {
+.zee-header-layout {
   @apply grid w-full px-6;
   grid-template-columns: 1fr 1fr;
 }
 
-.zee-header-other__left-section {
+.zee-header-layout__left-section {
   @apply col-start-1 col-end-2 self-center;
 }
 
-.zee-header-other__right-section {
+.zee-header-layout__right-section {
   @apply flex justify-end col-start-2 col-end-3;
 }

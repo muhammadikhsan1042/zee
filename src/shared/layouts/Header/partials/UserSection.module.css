@@ -1,32 +1,32 @@
-.zee-header-other__user-section {
+.zee-header-layout__user-section {
   @apply relative;
 }
 
-.zee-header-other__user-section__user {
+.zee-header-layout__user-section__user {
   @apply flex relative items-center cursor-pointer hover:bg-blue-50 py-2 px-4 rounded-md gap-2;
   user-select: none;
 }
 
-.zee-header-other__user-section__user-identity {
+.zee-header-layout__user-section__user-identity {
   @apply flex flex-col;
 }
 
-.zee-header-other__user-section__label {
+.zee-header-layout__user-section__label {
   @apply text-sm;
 }
 
-.zee-header-other__user-section__user-name {
+.zee-header-layout__user-section__user-name {
   @apply font-extrabold text-lg;
 }
 
-.zee-header-other__user-section__arrow-dropdown {
+.zee-header-layout__user-section__arrow-dropdown {
   @apply transition-all duration-500;
 }
 
-.zee-header-other__user-section__drowpdown-menu {
+.zee-header-layout__user-section__drowpdown-menu {
   @apply py-1 absolute top-[76px] bg-basic-white w-64 right-0 flex flex-col shadow-md scale-0 transition-all;
 }
 
-.zee-header-other__user-section__drowpdown-menu--show {
+.zee-header-layout__user-section__drowpdown-menu--show {
   @apply scale-100;
 }

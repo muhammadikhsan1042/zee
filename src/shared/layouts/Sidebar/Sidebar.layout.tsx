@@ -13,8 +13,8 @@ const SidebarLayout : FunctionComponent = memo(
     const handleLogout = useLogoutUtility();
 
     return (
-      <div className={styles["zee-sidebar-other"]}>
-        <div className={styles["zee-sidebar-other__brand"]}>
+      <div className={styles["zee-sidebar-layout"]}>
+        <div className={styles["zee-sidebar-layout__brand"]}>
           <Link to={ROUTES.INDEX}>
             <img
               src={`
@@ -24,20 +24,20 @@ const SidebarLayout : FunctionComponent = memo(
             />
           </Link>
         </div>
-        <div className={styles["zee-sidebar-other__menu"]}>
+        <div className={styles["zee-sidebar-layout__menu"]}>
           {
             SIDEBARMENU
               .map((v) => <MenuItemPartial key={v.id} {...v} />)
           }
         </div>
         <div
-          className={styles["zee-sidebar-other__logout"]}
+          className={styles["zee-sidebar-layout__logout"]}
           {...clickElement(handleLogout)}
         >
-          <div className={styles["zee-sidebar-other__logout-icon"]}>
+          <div className={styles["zee-sidebar-layout__logout-icon"]}>
             <Icon id="zee-sidebar-layout__icon-logout" name="logout" size={24} />
           </div>
-          <div className={styles["zee-sidebar-other__logout-label"]}>
+          <div className={styles["zee-sidebar-layout__logout-label"]}>
             <span>
               { t("SIDEBAR.LOGOUT") }
             </span>

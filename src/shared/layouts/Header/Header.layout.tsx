@@ -4,9 +4,9 @@ import { UserSectionPartial } from "./partials";
 
 const HeaderLayout : FunctionComponent = memo(
   () => (
-    <div className={styles["zee-header-other"]}>
-      <div id="OeZWsKMDmInCgWwPoJyu" className={styles["zee-header-other__left-section"]} />
-      <div className={styles["zee-header-other__right-section"]}>
+    <div className={styles["zee-header-layout"]}>
+      <div id="OeZWsKMDmInCgWwPoJyu" className={styles["zee-header-layout__left-section"]} />
+      <div className={styles["zee-header-layout__right-section"]}>
         <UserSectionPartial />
       </div>
     </div>

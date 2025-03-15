@@ -10,9 +10,10 @@ import { ROUTES } from "@shared/static/abstracts";
 import { resolvePathRoute } from "@shared/utilities";
 import { DashboardLayout } from "@shared/layouts";
 import { CustomRouteObject } from "@shared/static/types/Router.type";
-import { Breadcrumb, Proponent } from "@shared/components";
+import { Breadcrumb, Proponent, Error } from "@shared/components";
 import { useSelector } from "react-redux";
 import { sessionSelector } from "@shared/redux/System/System.selector";
+import { EditorLayout } from "@shared/layouts/Editor";
 import { AppearanceRoutes } from "./contents/appearance";
 import { AuthRoutes } from "./contents/auth";
 import { EditorRoutes } from "./contents/editor";
@@ -54,7 +55,7 @@ const AccessRoute: CustomRouteObject[] = [
   {
     path: ROUTES.INDEX,
     Component: DashboardLayout,
-    errorElement: <> noaccess </>,
+    errorElement: <Error.Route />,
     children: [
       {
         index: true,
@@ -67,7 +68,7 @@ const AccessRoute: CustomRouteObject[] = [
       },
       {
         path: ROUTES.EDITOR.INDEX,
-        Component: Outlet,
+        Component: EditorLayout,
         children: EditorRoutes,
       },
       {
@@ -82,11 +83,11 @@ const AccessRoute: CustomRouteObject[] = [
     children: [
       {
         index: true,
-        element: <> error </>,
+        element: <Error.Route />,
       },
       {
         path: ROUTES.ERROR.NOACCESS,
-        element: <> noaccess </>,
+        element: <Error.Route />,
       },
     ],
   },
