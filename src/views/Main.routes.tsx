@@ -9,10 +9,10 @@ import {
 import { ROUTES } from "@shared/static/abstracts";
 import { resolvePathRoute } from "@shared/utilities";
 import { DashboardLayout } from "@shared/layouts";
-import { CustomRouteObject } from "@shared/static/types/Router.type";
+import { CustomRouteObject } from "@shared/static/types";
 import { Breadcrumb, Proponent, Error } from "@shared/components";
 import { useSelector } from "react-redux";
-import { sessionSelector } from "@shared/redux/System/System.selector";
+import { sessionSelector } from "@shared/redux";
 import { EditorLayout } from "@shared/layouts/Editor";
 import { AppearanceRoutes } from "./contents/appearance";
 import { AuthRoutes } from "./contents/auth";

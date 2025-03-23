@@ -1,0 +1,55 @@
+.zee-main-social-media-section {
+    @apply w-full flex flex-col gap-2 border-b-4 border-double py-4;
+}
+
+.zee-main-social-media-section__headline {
+    @apply text-lg font-bold;
+}
+
+.zee-main-social-media-section__dnd-area {
+    @apply flex flex-col gap-2 max-h-64 overflow-y-auto overflow-x-hidden;
+}
+
+.zee-main-social-media-section__items {
+    @apply flex gap-4 items-center px-6 py-2 border rounded bg-basic-white cursor-pointer;
+}
+
+.zee-main-social-media-section__items:focus-within {
+    @apply border-2 border-blue-200;
+}
+
+.zee-main-social-media-section__position {
+    @apply flex flex-col gap-2;
+}
+
+.zee-main-social-media-section__position-item-container {
+    @apply flex overflow-hidden;
+}
+
+.zee-main-social-media-section__position-item {
+    @apply py-1 flex-grow text-center border border-gray-300 cursor-pointer hover:bg-gray-10;
+}
+
+.zee-main-social-media-section__position-item:first-child {
+    @apply rounded-s;
+}
+
+.zee-main-social-media-section__position-item:last-child {
+    @apply rounded-e;
+}
+
+.zee-main-social-media-section__position-item--active {
+    @apply bg-blue-300 text-basic-white border-none hover:bg-blue-300 hover:bg-opacity-90;
+}
+
+.zee-main-social-media-section__prefix{
+    @apply bg-gray-100 px-4 py-1 rounded-full text-sm flex-grow max-w-[200px] w-full text-center;
+}
+
+.zee-main-social-media-section__value {
+    @apply flex-grow;
+}
+
+.zee-main-social-media-section__value-input{
+    @apply outline-none;
+}

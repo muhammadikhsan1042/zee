@@ -1,0 +1,19 @@
+.zee-image-editor__option-content {
+    @apply flex gap-4 w-full flex-grow items-center justify-center;
+}
+
+.zee-image-editor__option-content__choice {
+    @apply rounded-md flex-grow h-32 flex flex-col justify-center items-center border border-gray-200 hover:bg-gray-10 p-3;
+}
+
+.zee-image-editor__option-content__choice--add {
+    @apply border-green-200 bg-green-10  hover:bg-green-50 text-green-400;
+}
+
+.zee-image-editor__option-content__choice--delete {
+    @apply border-red-200 bg-red-10  hover:bg-red-50 text-red-400;
+}
+
+.zee-image-editor__option-content__input-file {
+    @apply invisible absolute -top-10;
+}

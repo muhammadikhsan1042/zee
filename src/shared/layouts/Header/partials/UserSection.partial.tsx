@@ -5,7 +5,7 @@ import {
   FunctionComponent, memo, useCallback, useState,
 } from "react";
 import { useSelector } from "react-redux";
-import { sessionUserSelector } from "@shared/redux/System/System.selector";
+import { sessionUserSelector } from "@shared/redux";
 import classNames from "classnames";
 import DropdownMenuPartial from "./DropdownMenu.partial";
 import * as styles from "./UserSection.module.css";
@@ -41,7 +41,7 @@ const UserSectionPartial : FunctionComponent = memo(
             <span className={styles["zee-header-layout__user-section__user-name"]}>{displayName}</span>
           </div>
           <div className={styles["zee-header-layout__user-section__arrow-dropdown"]}>
-            <Icon id="zee-user-section__header__icon-arrow" name="arrow" size={24} rotate={show ? 180 : 0} />
+            <Icon id="zee-user-section__header__icon-arrow" name="arrow" size={16} rotate={show ? 180 : 0} />
           </div>
         </div>
         <div

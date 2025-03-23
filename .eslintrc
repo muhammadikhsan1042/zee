@@ -75,6 +75,9 @@
         "react/button-has-type" : "off",
         "class-methods-use-this": "off",
         "import/extensions": "off",
-        "import/no-unresolved": "off"
+        "import/no-unresolved": "off",
+        "react/no-danger": "off",
+        "react/jsx-fragments": "off",
+        "react/jsx-no-useless-fragment": "off"
     }
 }

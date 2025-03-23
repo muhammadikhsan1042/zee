@@ -1,7 +1,11 @@
 .zee-editor-layout {
-    @apply h-full w-full flex gap-2;
+    @apply h-full w-full flex gap-2 relative;
 }
 
 .zee-editor-layout__action-area {
-    @apply flex flex-1 justify-center;
+    @apply flex items-center flex-col w-[calc(100%-460px)];
+}
+
+.zee-editor-layout__preview-area {
+    @apply absolute max-w-[460px] w-full top-[126px] h-[calc(100%-154px)] right-0 z-10;
 }

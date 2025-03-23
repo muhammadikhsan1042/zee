@@ -1,6 +1,5 @@
 import { useLogoutUtility } from "@shared/hooks";
-import { dispatchRedux } from "@shared/redux/Provider.redux";
-import { currentUserAction } from "@shared/redux/System/System.action";
+import { currentUserAction, dispatchRedux } from "@shared/redux";
 import { LocalStorage, unAuthorizedEvent } from "@shared/utilities";
 import {
   FunctionComponent, memo, PropsWithChildren, useEffect,

@@ -1,9 +1,8 @@
-import {
-  FunctionComponent, memo,
-} from "react";
+import { RenderAction } from "@shared/components";
+import { FunctionComponent, memo } from "react";
 
 const IndexEditor: FunctionComponent = memo(
-  () => (<div> hallo </div>),
+  () => <RenderAction />,
 );
 
 export default IndexEditor;

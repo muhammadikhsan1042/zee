@@ -1,0 +1,17 @@
+.zee-rander-action__container-drag-handler {
+    @apply bg-gray-10 shadow-md bg-opacity-60 w-full flex py-6 px-4 rounded-xl gap-4 my-4;
+}
+
+.zee-rander-action__item-drag-handler__dragable-icon,
+.zee-rander-action__container-drag-handler__dragable-icon {
+    @apply flex items-center;
+}
+
+.zee-rander-action__item-drag-handler__content,
+.zee-rander-action__container-drag-handler__content { 
+    @apply flex-grow;
+}
+
+.zee-rander-action__item-drag-handler {
+    @apply flex gap-4 py-2 px-4 shadow-md border my-2 rounded-md bg-basic-white;
+}

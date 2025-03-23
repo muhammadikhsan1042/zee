@@ -30,6 +30,6 @@ html, body {
   @apply h-full;
 }
 
-.pns-main-container {
+.zee-main-container {
   @apply overflow-hidden h-full;
 }

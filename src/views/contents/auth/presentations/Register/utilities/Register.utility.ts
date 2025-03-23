@@ -7,9 +7,12 @@ import { useNavigate } from "react-router-dom";
 import { resolvePathRoute } from "@shared/utilities/Path";
 import { responseErrorMessage } from "@shared/utilities/ErrorHandle";
 import { useSelector } from "react-redux";
-import { isLoadingSelector } from "@shared/redux/System/System.selector";
-import { dispatchRedux } from "@shared/redux/Provider.redux";
-import { addPipelineAction, removePipelineAction } from "@shared/redux/System/System.action";
+import {
+  addPipelineAction,
+  dispatchRedux,
+  isLoadingSelector,
+  removePipelineAction,
+} from "@shared/redux";
 import {
   FormRegisterValue,
 } from "./Register.model";

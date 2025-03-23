@@ -7,3 +7,5 @@ export const isLoadingSelector = (identity: string) => createSelector(systemSele
 
 export const sessionSelector = createSelector(systemSelector, (state) => state.session);
 export const sessionUserSelector = createSelector(sessionSelector, (state) => state.user);
+
+export const modalSelector = createSelector(systemSelector, (state) => state.modal);

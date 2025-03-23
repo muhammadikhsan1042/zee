@@ -1,0 +1,28 @@
+.zee-collection-action {}
+
+.zee-collection-action__header {
+    @apply flex flex-col gap-1;
+}
+
+.zee-collection-action__title {
+    @apply text-lg;
+}
+
+.zee-collection-action__more-action {
+    @apply flex gap-2;
+}
+
+.zee-collection-action__more-action__left-side {
+}
+
+.zee-collection-action__more-action__right-side {
+    @apply flex-grow flex justify-end gap-2;
+}
+
+.zee-collection-action__input-title {
+    @apply outline-none py-1 cursor-pointer w-full text-ellipsis bg-basic-transparent;
+}
+
+.zee-collection-action__input-title:focus {
+    @apply cursor-text;
+}

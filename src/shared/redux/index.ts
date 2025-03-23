@@ -1,7 +1,3 @@
-import system from "./System";
-
-const redux = {
-  system,
-};
-
-export default redux;
+export * from "./Content";
+export * from "./System";
+export * from "./Provider.redux";

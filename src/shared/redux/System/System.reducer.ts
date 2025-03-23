@@ -2,10 +2,12 @@ import { createReducer } from "@reduxjs/toolkit";
 import { LocalStorage } from "@shared/utilities";
 import { SystemStore } from "./System.type";
 import {
+  showModalAction,
   addPipelineAction,
   currentUserAction,
   removePipelineAction,
   resetSystemStateAction,
+  hideModalAction,
 } from "./System.action";
 
 const identifier = LocalStorage.getIdentifier();
@@ -18,6 +20,7 @@ const initialState : SystemStore = {
     identifier,
     access: !!identifier,
   },
+  modal: {},
 };
 
 export const systemReducer = createReducer<SystemStore>(initialState, (builder) => {
@@ -45,6 +48,12 @@ export const systemReducer = createReducer<SystemStore>(initialState, (builder) 
     .addCase(currentUserAction.pending, (state) => {
       state.pipeline.global.push(currentUserAction.name);
       return state;
+    })
+    .addCase(showModalAction, (state, { payload }) => {
+      state.modal = payload;
+    })
+    .addCase(hideModalAction, (state) => {
+      state.modal = {};
     })
     .addCase(currentUserAction.fulfilled, (state, { payload }) => {
       state.pipeline.global = state.pipeline.global.delete(currentUserAction.name);

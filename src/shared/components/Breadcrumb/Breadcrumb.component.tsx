@@ -1,5 +1,7 @@
 import { Portal } from "@pensiel/supports/v1";
-import { Fragment, memo } from "react";
+import {
+  Fragment, memo,
+} from "react";
 import { NavLink } from "react-router-dom";
 
 import { t, resolvePathRoute } from "@shared/utilities";
@@ -19,7 +21,6 @@ const Breadcrumb: BreadcrumbComponent = memo(
       { id: "home", crumb: t("GLOBAL.HOME"), path: ROUTES.INDEX },
       ...crumbs,
     ];
-
     return (
       <Portal query="#gpfHbfbWzY4Kg1NRIDnl">
         <div className={styles["zee-breadcrumb-local-component"]}>

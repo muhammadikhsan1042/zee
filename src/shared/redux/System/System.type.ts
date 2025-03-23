@@ -11,6 +11,11 @@ export type SystemPipeline = string;
 
 export type SystemUserData = Pick<CurrentUserResponseData, "email" | "username" | "secondary_id">;
 
+export type SystemModal = {
+    id?: string;
+    props?: Record<string, any>
+}
+
 export type SystemStore = {
     pipeline: {
         // eslint-disable-next-line no-unused-vars
@@ -21,4 +26,5 @@ export type SystemStore = {
         access: boolean;
         user?: SystemUserData;
     }
+    modal: SystemModal
 }

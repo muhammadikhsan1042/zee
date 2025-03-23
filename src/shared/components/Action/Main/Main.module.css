@@ -1,0 +1,28 @@
+.zee-main-action {
+    @apply w-full;
+}
+
+.zee-main-action__headline-section {
+    @apply w-full flex gap-1 border-b-4 border-double py-4;
+}
+
+.zee-main-action_headline-container {
+    @apply w-full flex flex-col;
+}
+
+.zee-main-action_headline-title {
+    @apply text-2xl font-bold px-4 cursor-pointer;
+}
+
+.zee-main-action_headline-bio:focus,
+.zee-main-action_headline-title:focus {
+    @apply cursor-text outline-none;
+}
+
+.zee-main-action_headline-bio {
+    @apply text-lg font-normal px-4 cursor-pointer;
+}
+
+.zee-main-action_headline-bio--placeholder {
+    @apply text-gray-400;
+}

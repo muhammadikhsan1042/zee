@@ -1,0 +1,21 @@
+.zee-link-action {
+    @apply flex flex-col bg-red-400;
+}
+
+.zee-link-action__link-title {}
+
+.zee-link-action__link-sub-title {}
+
+.zee-link-action__link-url {}
+
+.zee-link-action__link-input-url,
+.zee-link-action__link-input-sub-title,
+.zee-link-action__link-input-title {
+    @apply outline-none py-1 cursor-pointer w-full text-ellipsis;
+}
+
+.zee-link-action__link-input-url:focus,
+.zee-link-action__link-input-sub-title:focus,
+.zee-link-action__link-input-title:focus {
+    @apply cursor-text;
+}

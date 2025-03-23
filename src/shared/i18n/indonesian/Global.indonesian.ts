@@ -9,4 +9,23 @@ export const GLOBAL = {
   NAME: "Nama",
   EMAIL: "Email",
   PASSWORD: "Password",
+
+  SOCIALMEDIA: "Media Sosial",
+
+  IMAGE: {
+    UPLOAD: "Unggah Gambar",
+    DELETE: "Hapus Gambar",
+  },
+
+  POSITION: "Posisi",
+  TOP: "Atas",
+  BOTTOM: "Bawah",
+
+  ITEM: "Item",
+  ITEMS: "Item",
+
+  YES: "Ya",
+  NO: "Tidak",
+
+  DELETE: "Hapus",
 };

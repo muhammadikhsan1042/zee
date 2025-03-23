@@ -26,7 +26,7 @@ const bootstrap = async () => {
   await import("@pensiel/supports/v1");
 
   const container = document.createElement("div");
-  container.setAttribute("class", styles["pns-main-container"]);
+  container.setAttribute("class", styles["zee-main-container"]);
   document.body.appendChild(container);
 
   const root = createRoot(container);
