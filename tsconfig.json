@@ -1,8 +1,7 @@
 {
   "compilerOptions": {
-    "baseUrl": "./src",
-    "module": "CommonJS",
-    "moduleResolution": "node",
+    "module": "esnext",
+    "moduleResolution": "bundler",
     "preserveConstEnums": true,
     "esModuleInterop": true,
     "resolveJsonModule": true,
@@ -13,9 +12,10 @@
     "strictFunctionTypes": true,
     "skipLibCheck": false,
     "paths": {
-      "@config/*" : ["config/*"],
-      "@shared/*" : ["shared/*"],
-    }
+      "@config/*" : ["./src/config/*"], 
+      "@shared/*" : ["./src/shared/*"],
+      "@views/*" : ["./src/views/*"],
+    },
   },
   "exclude": ["node_modules"],
   "include": ["src"],

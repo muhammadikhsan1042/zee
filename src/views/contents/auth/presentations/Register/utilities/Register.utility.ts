@@ -1,5 +1,5 @@
 import { useCallback } from "react";
-import network from "views/networks";
+import network from "@views/networks";
 import { SnackbarEvent, snackbarEvent, t } from "@shared/utilities";
 import { debounce } from "@pensiel/supports/v1";
 import { ROUTES } from "@shared/static/abstracts";

@@ -1,6 +1,6 @@
 import { LocalStorage, snackbarEvent } from "@shared/utilities";
 import { responseErrorMessage } from "@shared/utilities/ErrorHandle";
-import network from "views/networks";
+import network from "@views/networks";
 
 const { auth } = network;
 export const useLogoutUtility = () => {

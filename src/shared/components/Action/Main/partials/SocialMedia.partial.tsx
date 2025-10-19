@@ -7,7 +7,10 @@ import {
   Icon,
 } from "@pensiel/supports/v1";
 import {
-  dispatchRedux, sortSocialMediaContentAction, updatePropsSocialMediaContentAction, updateSocialMediaPositionContentAction,
+  dispatchRedux,
+  sortSocialMediaContentAction,
+  updatePropsSocialMediaContentAction,
+  updateSocialMediaPositionContentAction,
 } from "@shared/redux";
 import {
   SocialMedia,

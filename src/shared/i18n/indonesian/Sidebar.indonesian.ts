@@ -1,9 +1,9 @@
 export const SIDEBAR = {
-  HOME: "Home",
-  ANALYTICS: "Analytics",
+  HOME: "Beranda",
+  ANALYTICS: "Analisa",
   EDITOR: "Editor",
-  PRODUCT: "Product",
-  APPEARANCE: "Appearance",
-  SETTINGS: "Setting",
+  PRODUCT: "Produk",
+  APPEARANCE: "Tampilan",
+  SETTINGS: "Pengaturan",
   LOGOUT: "Keluar",
 };

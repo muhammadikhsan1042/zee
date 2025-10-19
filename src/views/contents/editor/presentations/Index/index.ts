@@ -8,7 +8,7 @@ export const breadcrumb: BreadcrumbProps = {
     {
       id: "editor",
       crumb: "Editor",
-      path: ROUTES.APPEARANCE.INDEX,
+      path: ROUTES.EDITOR.INDEX,
     },
   ],
 };

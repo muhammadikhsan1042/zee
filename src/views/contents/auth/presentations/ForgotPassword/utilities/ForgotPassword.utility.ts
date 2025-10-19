@@ -1,5 +1,5 @@
 import { snackbarEvent } from "@shared/utilities";
-import network from "views/networks";
+import network from "@views/networks";
 import { responseErrorMessage } from "@shared/utilities/ErrorHandle";
 import { PFormForgotPassword } from "./ForgotPassword.model";
 

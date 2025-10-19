@@ -21,7 +21,7 @@ const LinkAction: LinkActionComponent = memo(
 
     return (
       <div className={styles["zee-link-action"]}>
-        <h4 className={styles["zee-link-action__link-title"]}>
+        <h4>
           <input
             className={styles["zee-link-action__link-input-title"]}
             type="text"
@@ -35,7 +35,7 @@ const LinkAction: LinkActionComponent = memo(
             onChange={handleChange}
           />
         </h4>
-        <h4 className={styles["zee-link-action__link-sub-title"]}>
+        <h4>
           <input
             className={styles["zee-link-action__link-input-sub-title"]}
             type="text"
@@ -49,7 +49,7 @@ const LinkAction: LinkActionComponent = memo(
             onChange={handleChange}
           />
         </h4>
-        <h4 className={styles["zee-link-action__link-url"]}>
+        <h4>
           <input
             className={styles["zee-link-action__link-input-url"]}
             type="text"

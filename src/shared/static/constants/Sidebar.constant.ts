@@ -24,7 +24,7 @@ export const SIDEBARMENU : MenuItemProps[] = [
         label: t("SIDEBAR.EDITOR"),
       },
       {
-        path: ROUTES.EDITOR.PRODUCT,
+        path: ROUTES.PRODUCT.INDEX,
         label: t("SIDEBAR.PRODUCT"),
       },
     ],

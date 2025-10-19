@@ -14,7 +14,10 @@ export abstract class ROUTES {
 
   static readonly EDITOR = {
     INDEX: "editor",
-    PRODUCT: "product",
+  };
+
+  static readonly PRODUCT = {
+    INDEX: "product",
   };
 
   static readonly ANALYTICS = {

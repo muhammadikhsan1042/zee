@@ -24,7 +24,7 @@ const CollectionAction: CollectionActionComponent = memo(
     };
 
     return (
-      <div className={styles["zee-collection-action"]}>
+      <div>
         <div className={styles["zee-collection-action__header"]}>
           <div className={styles["zee-collection-action__title"]}>
             <h4>
@@ -43,7 +43,7 @@ const CollectionAction: CollectionActionComponent = memo(
             </h4>
           </div>
           <div className={styles["zee-collection-action__more-action"]}>
-            <div className={styles["zee-collection-action__more-action__left-side"]}>
+            <div>
               <span>{childreLength} {t("GLOBAL.ITEMS")}</span>
             </div>
             <div className={styles["zee-collection-action__more-action__right-side"]}>

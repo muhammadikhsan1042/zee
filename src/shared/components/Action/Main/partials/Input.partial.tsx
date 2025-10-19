@@ -10,7 +10,9 @@ import {
 } from "react";
 import { dispatchRedux, updatePropsBlockAction } from "@shared/redux";
 import { ERRORMESSAGE } from "@shared/static/abstracts";
+import classNames from "classnames";
 import { MainInputPartialComponent } from "./Input.type";
+import * as styles from "./Input.module.css";
 
 const MainInputPartial: MainInputPartialComponent = memo(({
   value,
@@ -28,7 +30,7 @@ const MainInputPartial: MainInputPartialComponent = memo(({
     condition: value ? "exist" : "empty",
   });
 
-  const onInput = (e: FormEvent<HTMLHeadingElement>) => {
+  const handleInput = (e: FormEvent<HTMLHeadingElement>) => {
     let text = e.currentTarget.textContent ?? "";
 
     if (validation?.maxLength && text.length > validation.maxLength) {
@@ -40,7 +42,6 @@ const MainInputPartial: MainInputPartialComponent = memo(({
         ),
       });
 
-      // eslint-disable-next-line no-param-reassign
       e.currentTarget.textContent = e.currentTarget.textContent?.slice(0, validation.maxLength) ?? "";
       text = e.currentTarget.textContent ?? "";
       e.currentTarget.blur();
@@ -54,14 +55,13 @@ const MainInputPartial: MainInputPartialComponent = memo(({
     );
   };
 
-  const onFocus = () => {
+  const handleFocus = () => {
     setState((prev) => ({ condition: prev.condition, placeholder: false }));
   };
 
-  const onBlur = (e: FocusEvent<HTMLHeadingElement, Element>) => {
+  const handleBlur = (e: FocusEvent<HTMLHeadingElement, Element>) => {
     const text = e.currentTarget.textContent ?? "";
 
-    // eslint-disable-next-line no-param-reassign
     e.target.innerHTML = text.trim();
 
     setState((prev) => ({
@@ -70,7 +70,7 @@ const MainInputPartial: MainInputPartialComponent = memo(({
     }));
   };
 
-  const onKeyDown = (e: KeyboardEvent<HTMLHeadingElement>) => {
+  const handleKeyDown = (e: KeyboardEvent<HTMLHeadingElement>) => {
     if (e.key === "Enter") e.preventDefault();
   };
 
@@ -97,11 +97,11 @@ const MainInputPartial: MainInputPartialComponent = memo(({
       <h1
         role="presentation"
         aria-label="headline"
-        className={className}
-        onInput={onInput}
-        onKeyDown={onKeyDown}
-        onFocus={onFocus}
-        onBlur={onBlur}
+        className={classNames(className, styles["zee-main-action__input"])}
+        onInput={handleInput}
+        onKeyDown={handleKeyDown}
+        onFocus={handleFocus}
+        onBlur={handleBlur}
         contentEditable
         suppressContentEditableWarning
       >

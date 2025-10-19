@@ -2,7 +2,7 @@ import { ROUTES } from "@shared/static/abstracts";
 import { Navigate } from "react-router-dom";
 import { resolvePathRoute } from "@shared/utilities";
 import { CustomRouteObject } from "@shared/static/types";
-import network from "views/networks";
+import network from "@views/networks";
 import {
   LoginAuth, RegisterAuth, ConfirmAuth, ForgotPasswordAuth,
   VerifyAuth,

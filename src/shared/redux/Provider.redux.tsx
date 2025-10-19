@@ -1,7 +1,6 @@
 import { configureStore, unwrapResult } from "@reduxjs/toolkit";
 import { FunctionComponent, memo, PropsWithChildren } from "react";
 import { Provider } from "react-redux";
-import reactotron from "@config/Reactotron.config";
 import { systemReducer } from "./System/System.reducer";
 import { contentReducer } from "./Content/Content.reducer";
 
@@ -13,7 +12,6 @@ export const store = configureStore({
   },
   enhancers: (getDefaultEnhancers) => {
     const enhancers = getDefaultEnhancers();
-    enhancers.push(reactotron.createEnhancer());
     return enhancers;
   },
   middleware: (getDefaultMiddleware) => {

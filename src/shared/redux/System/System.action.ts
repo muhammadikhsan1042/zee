@@ -1,6 +1,6 @@
 import { createAction, createAsyncThunk } from "@reduxjs/toolkit";
-import network from "views/networks";
-import { CurrentUserResponse } from "views/networks/Auth";
+import network from "@views/networks";
+import { CurrentUserResponse } from "@views/networks/Auth";
 import { SystemModal, SystemPipelineAction } from "./System.type";
 
 export const addPipelineAction = createAction<SystemPipelineAction>("system/insert-pipeline");

@@ -1,4 +1,4 @@
-import { CurrentUserResponseData } from "views/networks/Auth";
+import { CurrentUserResponseData } from "@views/networks/Auth";
 
 export type SystemPipelineTarget = "self" | "global";
 

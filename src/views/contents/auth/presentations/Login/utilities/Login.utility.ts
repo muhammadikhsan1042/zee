@@ -1,6 +1,6 @@
 import { LocalStorage, snackbarEvent } from "@shared/utilities";
 import { useCallback } from "react";
-import network from "views/networks";
+import network from "@views/networks";
 import { responseErrorMessage } from "@shared/utilities/ErrorHandle";
 import { useLocation } from "react-router-dom";
 import { PFormLogin } from "./Login.model";

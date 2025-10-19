@@ -1,7 +1,7 @@
 import { Suspense, Notification, StartedComponent } from "@shared/components";
 import { Form, stacker } from "@pensiel/supports/v1";
 import { createRoot } from "react-dom/client";
-import { MainRoutes } from "views";
+import { MainRoutes } from "./views";
 
 import ReduxProvider from "@shared/redux/Provider.redux";
 import ContextProvider from "@shared/contexts";

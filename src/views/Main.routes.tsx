@@ -9,14 +9,14 @@ import {
 import { ROUTES } from "@shared/static/abstracts";
 import { resolvePathRoute } from "@shared/utilities";
 import { DashboardLayout } from "@shared/layouts";
-import { CustomRouteObject } from "@shared/static/types";
+import { CustomRouteObject } from "@shared/static/types/Router.type";
 import { Breadcrumb, Proponent, Error } from "@shared/components";
 import { useSelector } from "react-redux";
 import { sessionSelector } from "@shared/redux";
-import { EditorLayout } from "@shared/layouts/Editor";
 import { AppearanceRoutes } from "./contents/appearance";
 import { AuthRoutes } from "./contents/auth";
 import { EditorRoutes } from "./contents/editor";
+import ProductRoutes from "./contents/product/Product.routes";
 
 const LoginNavigate: FunctionComponent = () => {
   const { href } = window.location;
@@ -68,8 +68,14 @@ const AccessRoute: CustomRouteObject[] = [
       },
       {
         path: ROUTES.EDITOR.INDEX,
-        Component: EditorLayout,
-        children: EditorRoutes,
+        Component: Outlet,
+        children: EditorRoutes.merge(
+          {
+            path: ROUTES.PRODUCT.INDEX,
+            Component: Outlet,
+            children: ProductRoutes,
+          },
+        ),
       },
       {
         path: ROUTES.OTHER,
@@ -133,7 +139,7 @@ const MainRoutes: FunctionComponent = memo(() => {
   const session = useSelector(sessionSelector);
   const router = createBrowserRouter(routes(true));
 
-  return <RouterProvider key={String.key()} router={router} />;
+  return <RouterProvider router={router} />;
 });
 
 export default MainRoutes;
