@@ -1,12 +1,8 @@
-import {
-  ChangeEvent,
-  Children,
-  memo,
-  useMemo,
-} from "react";
+import { ChangeEvent, Children, memo, useMemo } from "react";
 import { Icon } from "@pensiel/supports/v1";
 import { handleBlur, handleFocus, t } from "@shared/utilities";
 import { dispatchRedux, updatePropsBlockAction } from "@shared/redux";
+
 import { CollectionActionComponent } from "./Collection.type";
 import * as styles from "./Collection.module.css";
 
@@ -17,10 +13,12 @@ const CollectionAction: CollectionActionComponent = memo(
     const handleChange = (e: ChangeEvent<HTMLInputElement>) => {
       const { target } = e;
 
-      dispatchRedux(updatePropsBlockAction({
-        ids,
-        props: { [target.name]: target.value ?? "" },
-      }));
+      dispatchRedux(
+        updatePropsBlockAction({
+          ids,
+          props: { [target.name]: target.value ?? "" },
+        }),
+      );
     };
 
     return (
@@ -44,20 +42,42 @@ const CollectionAction: CollectionActionComponent = memo(
           </div>
           <div className={styles["zee-collection-action__more-action"]}>
             <div>
-              <span>{childreLength} {t("GLOBAL.ITEMS")}</span>
+              <span>
+                {childreLength} {t("GLOBAL.ITEMS")}
+              </span>
             </div>
-            <div className={styles["zee-collection-action__more-action__right-side"]}>
+            <div
+              className={
+                styles["zee-collection-action__more-action__right-side"]
+              }
+            >
               <div title="Layout">
-                <Icon id="zee-collection-action__icon-layout" name="layout" size={18} />
+                <Icon
+                  id="zee-collection-action__icon-layout"
+                  name="layout"
+                  size={18}
+                />
               </div>
               <div title="Copy">
-                <Icon id="zee-collection-action__icon-copy" name="copy" size={18} />
+                <Icon
+                  id="zee-collection-action__icon-copy"
+                  name="copy"
+                  size={18}
+                />
               </div>
               <div title="Delete">
-                <Icon id="zee-collection-action__icon-delete" name="trash" size={18} />
+                <Icon
+                  id="zee-collection-action__icon-delete"
+                  name="trash"
+                  size={18}
+                />
               </div>
               <div title="Visibility">
-                <Icon id="zee-collection-action__icon-visibility" name="open-eye" size={18} />
+                <Icon
+                  id="zee-collection-action__icon-visibility"
+                  name="open-eye"
+                  size={18}
+                />
               </div>
             </div>
           </div>

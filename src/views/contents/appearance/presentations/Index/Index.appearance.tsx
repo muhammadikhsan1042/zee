@@ -1,9 +1,5 @@
-import {
-  FunctionComponent, memo,
-} from "react";
+import { FunctionComponent, memo } from "react";
 
-const IndexAppearance: FunctionComponent = memo(
-  () => (<>hallo</>),
-);
+const IndexAppearance: FunctionComponent = memo(() => <>hallo</>);
 
 export default IndexAppearance;

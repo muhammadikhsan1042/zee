@@ -1,0 +1,66 @@
+{
+  "GLOBAL": {
+    "ACTION": {
+      "ID": "Aksi"
+    },
+    "HOME": {
+      "ID": "Beranda"
+    },
+    "SEARCH": {
+      "ID": "Pencarian"
+    },
+    "BACK": {
+      "ID": "Kembali"
+    },
+    "SUBMIT": {
+      "ID": "Simpan"
+    },
+    "USERNAME": {
+      "ID": "Nama Pengguna"
+    },
+    "NAME": {
+      "ID": "Nama"
+    },
+    "EMAIL": {
+      "ID": "Email"
+    },
+    "PASSWORD": {
+      "ID": "Password"
+    },
+    "SOCIALMEDIA": {
+      "ID": "Media Sosial"
+    },
+    "IMAGE": {
+      "UPLOAD": {
+        "ID": "Unggah Gambar"
+      },
+      "DELETE": {
+        "ID": "Hapus Gambar"
+      }
+    },
+    "POSITION": {
+      "ID": "Posisi"
+    },
+    "TOP": {
+      "ID": "Atas"
+    },
+    "BOTTOM": {
+      "ID": "Bawah"
+    },
+    "ITEM": {
+      "ID": "Item"
+    },
+    "ITEMS": {
+      "ID": "Item"
+    },
+    "YES": {
+      "ID": "Ya"
+    },
+    "NO": {
+      "ID": "Tidak"
+    },
+    "DELETE": {
+      "ID": "Hapus"
+    }
+  }
+}

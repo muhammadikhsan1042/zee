@@ -4,13 +4,13 @@ const {
   container: {
     ModuleFederationPlugin,
   },
-  HotModuleReplacementPlugin,
   ProvidePlugin,
   DefinePlugin,
   SourceMapDevToolPlugin,
 } = require("webpack");
 const CopyPlugin = require("copy-webpack-plugin");
 const TsconfigPathsPlugin = require("tsconfig-paths-webpack-plugin");
+const ReactRefreshWebpackPlugin = require('@pmmmwh/react-refresh-webpack-plugin');
 
 const dotenv = require("dotenv");
 
@@ -57,7 +57,16 @@ exports.default = (env, argv) => {
         {
           test: /\.?(js|jsx|ts|tsx)$/,
           exclude: /node_modules/,
-          use: ["babel-loader"],
+          use: [
+            {
+              loader: "babel-loader",
+              options: {
+                plugins: [
+                  !production && require.resolve('react-refresh/babel'),
+                ].filter(Boolean),
+              },
+            },
+          ],
         },
         {
           test: /\.css$/i,
@@ -89,7 +98,9 @@ exports.default = (env, argv) => {
       new DefinePlugin({
         "process.env": JSON.stringify(envfile),
       }),
-      new HotModuleReplacementPlugin(),
+      !production && new ReactRefreshWebpackPlugin({
+          overlay: false, 
+      }),
       new HtmlWebpackPlugin({
         template: path.join(__dirname, "public", "index.html"),
         publicPath: "/",
@@ -122,7 +133,7 @@ exports.default = (env, argv) => {
       }),
     ],
     devServer: {
-      port: 9000,
+      port: 9099,
       compress: true,
       historyApiFallback: true,
       hot: true,

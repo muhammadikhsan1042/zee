@@ -1,0 +1,60 @@
+{
+    "MENU": {
+        "HOME": {
+            "INDEX": {
+                "ID": "Beranda"
+            }
+        },
+        "ANALYTICS": {
+            "INDEX": {
+                "ID": "Analisa"
+            }
+        },
+        "EDITOR": {
+            "INDEX": {
+                "ID": "Editor"
+            }
+        },
+        "PRODUCT": {
+            "PHYSICAL": {
+                "INDEX": {
+                    "ID": "Produk Fisik"
+                },
+                "CREATE": {
+                    "ID": "Create"
+                }
+            },
+            "DIGITAL": {
+                "INDEX": {
+                    "ID": "Produk Digital"
+                },
+                "CREATE": {
+                    "ID": "Create"
+                }
+            },
+            "SERVICE": {
+                "INDEX": {
+                    "ID": "Produk Jasa"
+                },
+                "CREATE": {
+                    "ID": "Create"
+                }
+            }
+        },
+        "APPEARANCE": {
+            "INDEX": {
+                "ID": "Tampilan"
+            }
+        },
+        "SETTINGS": {
+            "INDEX": {
+                "ID": "Pengaturan"
+            }
+        },
+        "LOGOUT": {
+            "INDEX": {
+                "ID": "Keluar"
+            }
+        }
+    }
+}

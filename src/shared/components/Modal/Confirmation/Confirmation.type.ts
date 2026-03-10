@@ -1,4 +1,4 @@
-import { FunctionComponent } from "react";
+import { FunctionComponent, JSX } from "react";
 
 export type ConfirmationModalProps = {
     header: string;
@@ -7,6 +7,7 @@ export type ConfirmationModalProps = {
     onPositiveClick?: () => void;
     onNagativeClick?: () => void;
     onClose?: () => void;
+    text: string | JSX.Element;
 };
 
 export type ConfirmationModalCompoennt = FunctionComponent<ConfirmationModalProps>;

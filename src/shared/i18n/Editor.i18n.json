@@ -1,0 +1,28 @@
+{
+  "EDITOR": {
+    "MAIN": {
+      "BRAND": {
+        "ID": "Tambahkan Brand"
+      },
+      "ADDBIO": {
+        "ID": "Tambahkan Bio"
+      }
+    },
+    "COLLECTION": {
+      "TITLE": {
+        "ID": "Tambahkan judul koleksi"
+      }
+    },
+    "LINK": {
+      "TITLE": {
+        "ID": "Tambahkan link"
+      },
+      "SUBTITLE": {
+        "ID": "Tambahkan deskripsi"
+      },
+      "URL": {
+        "ID": "Tambahkan URL"
+      }
+    }
+  }
+}

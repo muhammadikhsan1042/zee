@@ -1,8 +1,6 @@
 import { isRouteErrorResponse } from "react-router-dom";
 
-const ErrorBoundary = ({
-  error,
-}: any) => {
+const ErrorBoundary = ({ error }: any) => {
   if (isRouteErrorResponse(error)) {
     return (
       <>
@@ -12,7 +10,8 @@ const ErrorBoundary = ({
         <p>{error.data}</p>
       </>
     );
-  } if (error instanceof Error) {
+  }
+  if (error instanceof Error) {
     return (
       <div>
         <h1>Error</h1>

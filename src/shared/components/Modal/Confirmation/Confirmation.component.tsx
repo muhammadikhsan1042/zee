@@ -1,5 +1,6 @@
 import { Button, Modal } from "@pensiel/supports/v1";
 import { memo } from "react";
+
 import { ConfirmationModalCompoennt } from "./Confirmation.type";
 import * as styles from "./Confirmation.module.css";
 
@@ -13,20 +14,46 @@ const ConfirmationModal: ConfirmationModalCompoennt = memo(
     onNagativeClick,
     onPositiveClick,
     onClose,
+    text,
   }) => (
-    <Modal.Container id="zee-confirmation-modal" background="black" size="small" onOutsideClick={onClose}>
-      <Modal.Header id="zee-confirmation-modal__header" header={header} onClose={onClose} />
+    <Modal.Container
+      id="zee-confirmation-modal"
+      background="black"
+      size="small"
+      onOutsideClick={onClose}
+    >
+      <Modal.Header
+        id="zee-confirmation-modal__header"
+        header={header}
+        onClose={onClose}
+      />
+      <div className={styles["zee-confirmation-modal__confirmation-text"]}>
+        <span> {text} </span>
+      </div>
       <div className={styles["zee-confirmation-modal__button-container"]}>
-        <Button id="zee-confirmation-modal__positive-button" type="button" color="green" onClick={onPositiveClick}>
+        {negativeTitle && (
+          <Button
+            id="zee-confirmation-modal__negative-button"
+            className={styles["zee-confirmation-modal__button"]}
+            type="button"
+            variant="outline"
+            color="gray"
+            size="sm"
+            onClick={onNagativeClick}
+          >
+            {negativeTitle}
+          </Button>
+        )}
+        <Button
+          id="zee-confirmation-modal__positive-button"
+          className={styles["zee-confirmation-modal__button"]}
+          type="button"
+          color="green"
+          size="sm"
+          onClick={onPositiveClick}
+        >
           {positiveTitle}
         </Button>
-        {
-          negativeTitle && (
-            <Button id="zee-confirmation-modal__negative-button" type="button" variant="outline" color="gray" onClick={onNagativeClick}>
-              {negativeTitle}
-            </Button>
-          )
-        }
       </div>
     </Modal.Container>
   ),

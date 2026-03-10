@@ -17,7 +17,18 @@ export abstract class ROUTES {
   };
 
   static readonly PRODUCT = {
-    INDEX: "product",
+    PHYSICAL: {
+      INDEX: "physical-product",
+      CREATE: "create",
+    },
+    DIGITAL: {
+      INDEX: "digital-product",
+      CREATE: "create",
+    },
+    SERVICE: {
+      INDEX: "service-product",
+      CREATE: "create",
+    },
   };
 
   static readonly ANALYTICS = {

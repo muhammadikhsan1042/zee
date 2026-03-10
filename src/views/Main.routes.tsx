@@ -1,4 +1,4 @@
-import { FunctionComponent, memo } from "react";
+import { Fragment, FunctionComponent, memo } from "react";
 import {
   Navigate,
   Outlet,
@@ -13,21 +13,18 @@ import { CustomRouteObject } from "@shared/static/types/Router.type";
 import { Breadcrumb, Proponent, Error } from "@shared/components";
 import { useSelector } from "react-redux";
 import { sessionSelector } from "@shared/redux";
+import { Form } from "@pensiel/supports/v1";
+
 import { AppearanceRoutes } from "./contents/appearance";
 import { AuthRoutes } from "./contents/auth";
 import { EditorRoutes } from "./contents/editor";
-import ProductRoutes from "./contents/product/Product.routes";
+import ProductRoutes from "./contents/physical-product/Product.routes";
 
 const LoginNavigate: FunctionComponent = () => {
   const { href } = window.location;
   return (
     <Navigate
-      to={
-        resolvePathRoute(
-          ROUTES.AUTH.INDEX,
-          ROUTES.AUTH.LOGIN,
-        )
-      }
+      to={resolvePathRoute(ROUTES.AUTH.INDEX, ROUTES.AUTH.LOGIN)}
       state={{ back: href }}
     />
   );
@@ -37,7 +34,7 @@ const GuestRoutes: CustomRouteObject[] = [
   {
     path: ROUTES.INDEX,
     Component: Outlet,
-    errorElement: (<LoginNavigate />),
+    errorElement: <LoginNavigate />,
     children: [
       {
         index: true,
@@ -69,13 +66,11 @@ const AccessRoute: CustomRouteObject[] = [
       {
         path: ROUTES.EDITOR.INDEX,
         Component: Outlet,
-        children: EditorRoutes.merge(
-          {
-            path: ROUTES.PRODUCT.INDEX,
-            Component: Outlet,
-            children: ProductRoutes,
-          },
-        ),
+        children: EditorRoutes.merge({
+          path: ROUTES.PRODUCT.PHYSICAL.INDEX,
+          Component: Outlet,
+          children: ProductRoutes,
+        }),
       },
       {
         path: ROUTES.OTHER,
@@ -105,38 +100,40 @@ const recreate = (routes: CustomRouteObject[]): RouteObject[] => {
 
     if (r?.render) {
       const { render } = r;
+
+      const Parent = r.form ? Form.Provider : Fragment;
+
       cp.element = (
-        <>
-          {
-            render?.breadcrumb && (<Breadcrumb {...render.breadcrumb} />)
-          }
-          {
-            render?.Proponent && (
-              <Proponent.Container>
-                <render.Proponent />
-              </Proponent.Container>
-            )
-          }
+        <Parent>
+          {render?.breadcrumb && <Breadcrumb {...render.breadcrumb} />}
+          {render?.Proponent && (
+            <Proponent.Container>
+              <render.Proponent />
+              {render.Action && <render.Action />}
+            </Proponent.Container>
+          )}
           <render.Content />
-        </>
+        </Parent>
       );
     }
 
-    if (r.children) cp.children = recreate(r.children);
+    if (r.children) {
+      cp.children = recreate(r.children);
+    }
     return cp;
   });
 
   return recreates;
 };
 
-const routes = (isLogin: boolean) : RouteObject[] => {
+const routes = (isLogin: boolean): RouteObject[] => {
   const routers = isLogin ? AccessRoute : GuestRoutes;
   return recreate(routers);
 };
 
 const MainRoutes: FunctionComponent = memo(() => {
-  // eslint-disable-next-line no-unused-vars
   const session = useSelector(sessionSelector);
+  const _ = session;
   const router = createBrowserRouter(routes(true));
 
   return <RouterProvider router={router} />;

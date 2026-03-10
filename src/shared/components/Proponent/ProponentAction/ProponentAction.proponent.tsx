@@ -1,17 +1,14 @@
-import { Button } from "@pensiel/supports/v1";
+import { Button, Portal } from "@pensiel/supports/v1";
 import { memo } from "react";
+
 import * as styles from "./ProponentAction.module.css";
 import { ProponentActionComponent } from "./ProponentAction.type";
 
 const ProponentAction: ProponentActionComponent = memo(
-  ({
-    children,
-    importAction,
-    exportAction,
-  }) => (
-    <div className={styles["zee-proponent-action-local-component"]}>
-      {
-        importAction && (
+  ({ children, importAction, exportAction }) => (
+    <Portal query="#A6jP9yZk4sQb7tRm">
+      <div className={styles["zee-proponent-action-local-component"]}>
+        {importAction && (
           <Button
             color="green"
             type="button"
@@ -20,11 +17,9 @@ const ProponentAction: ProponentActionComponent = memo(
           >
             {importAction.title}
           </Button>
-        )
-      }
-      { children }
-      {
-        exportAction && (
+        )}
+        {children}
+        {exportAction && (
           <Button
             color="orange"
             type="button"
@@ -33,9 +28,9 @@ const ProponentAction: ProponentActionComponent = memo(
           >
             {exportAction.title}
           </Button>
-        )
-      }
-    </div>
+        )}
+      </div>
+    </Portal>
   ),
 );
 

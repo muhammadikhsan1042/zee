@@ -1,0 +1,51 @@
+.zee-link-atomic{
+  @apply transition-all duration-300 font-semibold relative flex items-center justify-center;
+}
+
+.zee-link-atomic[disabled]{
+  @apply opacity-20;
+}
+
+.zee-link-atomic--s-sm{
+  @apply py-2 px-5 text-sm rounded-sm;
+}
+
+.zee-link-atomic--s-md{
+  @apply py-2 px-7 text-base rounded-md;
+}
+
+.zee-link-atomic--s-lg{
+  @apply py-2 px-8 text-base rounded-lg;
+}
+
+.zee-link-atomic--c-gray.zee-link-atomic--v-outline {
+  @apply border-2 border-gray-300 bg-basic-white hover:bg-gray-50 text-basic-black font-extrabold;
+}
+
+.zee-link-atomic--c-gray.zee-link-atomic--v-fill {
+  @apply bg-gray-300 hover:bg-gray-400 text-basic-white;
+}
+
+.zee-link-atomic--c-blue.zee-link-atomic--v-outline {
+  @apply border-2 bg-basic-white border-blue-300 hover:bg-blue-50 text-blue-300 font-extrabold;
+}
+
+.zee-link-atomic--c-blue.zee-link-atomic--v-fill {
+  @apply bg-blue-300 hover:bg-blue-400 text-basic-white;
+}
+
+.zee-link-atomic--c-green.zee-link-atomic--v-outline {
+  @apply border-2 bg-basic-white border-green-300 hover:bg-green-50 text-green-300 font-extrabold;  
+}
+
+.zee-link-atomic--c-green.zee-link-atomic--v-fill {
+  @apply bg-green-300 hover:bg-green-400 text-basic-white;  
+}
+
+.zee-link-atomic--c-orange.zee-link-atomic--v-outline {
+  @apply border-2 bg-basic-white border-orange-300 hover:bg-orange-50 text-orange-300 font-extrabold;
+}
+
+.zee-link-atomic--c-orange.zee-link-atomic--v-fill {
+  @apply bg-orange-300 hover:bg-orange-400 text-basic-white;
+}

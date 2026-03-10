@@ -1,0 +1,65 @@
+{
+  "AUTH": {
+    "LOGIN": {
+      "TITLE": {
+        "ID": "Masuk"
+      },
+      "INTRODUCE": {
+        "ID": "Selamat datang kembali! Mohon masuk untuk mengunakan akun kamu"
+      },
+      "REMEMBERME": {
+        "ID": "Ingat Saya?"
+      },
+      "FORGOTPASSWORD": {
+        "ID": "Lupa Password?"
+      },
+      "REGISTERBUTTON": {
+        "ID": "Daftar"
+      }
+    },
+    "REGISTER": {
+      "TITLE": {
+        "ID": "Daftar"
+      },
+      "INTRODUCE": {
+        "ID": "Selamat datang! Silahkan lengkapi akun anda!!"
+      },
+      "PHONENUMBER": {
+        "ID": "Nomor Handphone (08xxxxxxxxxx)"
+      },
+      "BACKBUTTON": {
+        "ID": "Masuk"
+      }
+    },
+    "FORGOTPASSWORD": {
+      "TITLE": {
+        "ID": "Lupa Kata Sandi"
+      },
+      "INTRODUCE": {
+        "ID": "Kami akan coba membantu membuatkan password baru untuk kamu"
+      },
+      "ACTIONBUTTON": {
+        "ID": "Buat Kata Sandi Baru"
+      }
+    },
+    "CONFIRM": {
+      "TITLE": {
+        "ID": "Konfirmasi Akunmu!"
+      },
+      "ANNOUNCE": {
+        "ID": "Kami telah mengirimkan pesan konfirmasi ke email kamu"
+      },
+      "EXPLAIN": {
+        "ID": "Akun kamu akan di hapus secara otomatis jika tidak ada konfirmasi dalam 30 hari kedepan."
+      }
+    },
+    "VERIFY": {
+      "FAIL": {
+        "ID": "Akun gagal di verifikasi"
+      },
+      "SUCCESS": {
+        "ID": "Akun berhasil di verifikasi"
+      }
+    }
+  }
+}

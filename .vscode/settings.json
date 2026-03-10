@@ -8,5 +8,9 @@
     "css": "css"
   },
   "css.lint.unknownAtRules": "ignore",
-  "npm-scripts.showStartNotification": false
+  "npm-scripts.showStartNotification": false,
+  "editor.indentSize": 2,
+  "editor.insertSpaces": true,
+  "editor.tabSize": 2,
+  "editor.detectIndentation": false
 }

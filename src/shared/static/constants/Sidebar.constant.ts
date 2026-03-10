@@ -10,7 +10,7 @@ export const SIDEBARMENU : MenuItemProps[] = [
     item: [
       {
         index: true,
-        label: t("SIDEBAR.HOME"),
+        label: t("MENU.HOME.INDEX"),
       },
     ],
   },
@@ -21,11 +21,11 @@ export const SIDEBARMENU : MenuItemProps[] = [
     item: [
       {
         index: true,
-        label: t("SIDEBAR.EDITOR"),
+        label: t("MENU.EDITOR.INDEX"),
       },
       {
-        path: ROUTES.PRODUCT.INDEX,
-        label: t("SIDEBAR.PRODUCT"),
+        path: ROUTES.PRODUCT.PHYSICAL.INDEX,
+        label: t("MENU.PRODUCT.PHYSICAL.INDEX"),
       },
     ],
   },
@@ -36,7 +36,7 @@ export const SIDEBARMENU : MenuItemProps[] = [
     item: [
       {
         index: true,
-        label: t("SIDEBAR.ANALYTICS"),
+        label: t("MENU.ANALYTICS.INDEX"),
       },
     ],
   },
@@ -47,7 +47,7 @@ export const SIDEBARMENU : MenuItemProps[] = [
     item: [
       {
         index: true,
-        label: t("SIDEBAR.APPEARANCE"),
+        label: t("MENU.APPEARANCE.INDEX"),
       },
     ],
   },
@@ -58,7 +58,7 @@ export const SIDEBARMENU : MenuItemProps[] = [
     item: [
       {
         index: true,
-        label: t("SIDEBAR.SETTINGS"),
+        label: t("MENU.SETTINGS.INDEX"),
       },
     ],
   },

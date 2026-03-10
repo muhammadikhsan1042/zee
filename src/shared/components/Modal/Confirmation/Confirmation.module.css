@@ -1,3 +1,11 @@
 .zee-confirmation-modal__button-container {
-    @apply flex flex-grow justify-center flex-col gap-2;
+    @apply flex justify-center gap-2 h-10 w-full px-8;
+}
+
+.zee-confirmation-modal__button {
+    @apply flex-grow;
+}
+
+.zee-confirmation-modal__confirmation-text {
+    @apply flex-grow flex items-center justify-center;
 }

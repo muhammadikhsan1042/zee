@@ -1,0 +1,22 @@
+{
+  "ERROR": {
+    "REQUIRED": {
+      "ID": "{0} harus diisi"
+    },
+    "INVALID": {
+      "ID": "{0} tidak sesuai"
+    },
+    "MINLENGTH": {
+      "ID": "{0} minimal {1} karakter"
+    },
+    "MAXLENGTH": {
+      "ID": "{0} maximal {1} karakter"
+    },
+    "PASSWORD": {
+      "ID": "Password harus mengandung huruf besar, huruf kecil, dan angka"
+    },
+    "USERNAME": {
+      "ID": "Nama pengguna tidak boleh mengandung spasi, symbol dan tanda baca"
+    }
+  }
+}

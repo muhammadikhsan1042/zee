@@ -1,4 +1,5 @@
 export * from "./Breadcrumb";
+export * from "./Link";
 export * from "./Containers";
 export * from "./Proponent";
 export * from "./Search";

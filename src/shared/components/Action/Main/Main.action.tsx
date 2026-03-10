@@ -1,11 +1,7 @@
-import {
-  memo,
-} from "react";
-import {
-  dispatchRedux,
-  updatePropsBlockAction,
-} from "@shared/redux";
+import { memo } from "react";
+import { dispatchRedux, updatePropsBlockAction } from "@shared/redux";
 import { ImageEditor } from "@shared/components";
+
 import * as styles from "./Main.module.css";
 import { MainActionComponent } from "./Main.type";
 import MainInputPartial from "./partials/Input.partial";
@@ -15,19 +11,25 @@ const MainAction: MainActionComponent = memo((props) => {
   const { ids, children, ...content } = props;
 
   const handleImageChange = (result: string | null) => {
-    if (!result) return;
+    if (!result) {
+      return;
+    }
 
-    dispatchRedux(updatePropsBlockAction({
-      ids,
-      props: { image: result },
-    }));
+    dispatchRedux(
+      updatePropsBlockAction({
+        ids,
+        props: { image: result },
+      }),
+    );
   };
 
   const handleImageDelete = () => {
-    dispatchRedux(updatePropsBlockAction({
-      ids,
-      props: { image: undefined },
-    }));
+    dispatchRedux(
+      updatePropsBlockAction({
+        ids,
+        props: { image: undefined },
+      }),
+    );
   };
 
   return (

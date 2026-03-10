@@ -1,8 +1,10 @@
 import i18n from "i18next";
-import { indonesian } from "@shared/i18n";
+import { localization } from "@shared/i18n";
 import { LocalStorage } from "@shared/utilities";
 
 let lang = LocalStorage.getLanguage();
+
+const { indonesian } = localization;
 
 if (!lang) {
   lang = {

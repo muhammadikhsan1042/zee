@@ -1,5 +1,6 @@
 {
   "compilerOptions": {
+    "rootDir": "./src",
     "module": "esnext",
     "moduleResolution": "bundler",
     "preserveConstEnums": true,
@@ -11,6 +12,8 @@
     "outDir": "./dist/types",
     "strictFunctionTypes": true,
     "skipLibCheck": false,
+    "types": ["node"],
+    "lib": ["esnext", "DOM"],
     "paths": {
       "@config/*" : ["./src/config/*"], 
       "@shared/*" : ["./src/shared/*"],

@@ -3,23 +3,24 @@ import { Navigate } from "react-router-dom";
 import { resolvePathRoute } from "@shared/utilities";
 import { CustomRouteObject } from "@shared/static/types";
 import network from "@views/networks";
+
 import {
-  LoginAuth, RegisterAuth, ConfirmAuth, ForgotPasswordAuth,
+  LoginAuth,
+  RegisterAuth,
+  ConfirmAuth,
+  ForgotPasswordAuth,
   VerifyAuth,
 } from "./presentations";
 
 const AuthRoutes: CustomRouteObject[] = [
   {
     index: true,
-    element: <Navigate
-      to={
-        resolvePathRoute(
-          ROUTES.AUTH.INDEX,
-          ROUTES.AUTH.LOGIN,
-        )
-      }
-      replace
-    />,
+    element: (
+      <Navigate
+        to={resolvePathRoute(ROUTES.AUTH.INDEX, ROUTES.AUTH.LOGIN)}
+        replace
+      />
+    ),
   },
   {
     path: ROUTES.AUTH.LOGIN,
@@ -42,7 +43,9 @@ const AuthRoutes: CustomRouteObject[] = [
     element: <VerifyAuth />,
     loader: async ({ params }) => {
       const { user } = params;
-      if (!user) return false;
+      if (!user) {
+        return false;
+      }
 
       try {
         const resp = await network.auth.ConfirmationEmail(user);

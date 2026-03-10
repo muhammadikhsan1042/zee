@@ -1,22 +1,23 @@
 import { ChangeEvent, memo } from "react";
 import { handleBlur, handleFocus, t } from "@shared/utilities";
 import { dispatchRedux, updatePropsBlockAction } from "@shared/redux";
+
 import { LinkActionComponent } from "./Link.type";
 import * as styles from "./Link.module.css";
 
 const LinkAction: LinkActionComponent = memo(
-  ({
-    ids, link, thumbnail, title, subTitle,
-  }) => {
+  ({ ids, link, thumbnail, title, subTitle }) => {
     const handleChange = (e: ChangeEvent<HTMLInputElement>) => {
       const { target } = e;
 
-      dispatchRedux(updatePropsBlockAction({
-        ids,
-        props: {
-          [target.name]: target.value ?? "",
-        },
-      }));
+      dispatchRedux(
+        updatePropsBlockAction({
+          ids,
+          props: {
+            [target.name]: target.value ?? "",
+          },
+        }),
+      );
     };
 
     return (

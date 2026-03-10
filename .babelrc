@@ -8,5 +8,13 @@
       }
     ],
     "@babel/preset-typescript"
+  ],
+  "plugins": [
+    [
+      "@locator/babel-jsx/dist",
+      {
+        "env": "development"
+      }
+    ]
   ]
 }
